@@ -13,7 +13,12 @@ not independently verified marketplace publication dates.
 
 ## 0.1.25 - 2026-12-20
 
-- Skill: update the bundled Nessie guidance.
+- Skill: run a Nessie skill by name without installing it. The agent finds it with `nessie_skill_ls`, loads its validated files with `nessie_skill_installable`, and reports any tool the skill needs that is missing.
+- Skill: sync Nessie skills and bundles to this bot as private skills. The agent previews changes with `nessie_skill_sync_plan`, installs or updates with `UpdateSkill` after approval, and flags local edits instead of overwriting them. Packages with files outside `scripts/`, `references/` and `assets/` run on demand instead.
+- Skill: keep synced skills up to date by default. The first approval also covers future updates and skills added to a bundle, and a daily routine applies them. Ask for a one-time install to skip it.
+- Skill: review a skill's failures over a named period, or one failed use, and propose changes before editing.
+- Skill: create a skill from a Nessie suggestion when asked, after checking that no existing skill already covers it.
+- Skill: document Viewer sharing for individual provider folders, meetings, notes and files.
 
 ## 0.1.24 - 2026-12-03
 
