@@ -11,6 +11,10 @@ Intermediate skill versions 0.1.4 and 0.1.7 never reached `main` separately;
 their changes are included in 0.1.5 and 0.1.8. Entries record repository changes,
 not independently verified marketplace publication dates.
 
+## 0.1.25 - 2026-12-20
+
+- Skill: update the bundled Nessie guidance.
+
 ## 0.1.24 - 2026-12-03
 
 - Skill: add a "Creating Signals" section and document `nessie_signal_list`, `nessie_signal_preview`, `nessie_signal_create`, and `nessie_signal_retire`: reuse an existing signal when one fits, preview a definition on a few of the user's nodes, create it once the user agrees, and ask before overriding a built-in signal or retiring one.
