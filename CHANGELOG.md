@@ -13,7 +13,7 @@ not independently verified marketplace publication dates.
 
 ## 0.1.27 - 2026-12-21
 
-- Skill: update the bundled Nessie guidance.
+- Skill: document `nessie_wiki_history_delete`, which permanently erases one past value of a wiki Field. The agent erases only when asked, shows the exact entry first, and corrects a wrong value with `nessie_wiki_set` instead.
 
 ## 0.1.26 - 2026-12-21
 
