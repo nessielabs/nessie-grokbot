@@ -11,6 +11,10 @@ Intermediate skill versions 0.1.4 and 0.1.7 never reached `main` separately;
 their changes are included in 0.1.5 and 0.1.8. Entries record repository changes,
 not independently verified marketplace publication dates.
 
+## 0.1.27 - 2026-12-21
+
+- Skill: update the bundled Nessie guidance.
+
 ## 0.1.26 - 2026-12-21
 
 - Skill: start questions about one person, company, or project from its wiki page when the user's account has a wiki, then follow the page's cited sources for exact or recent details.
