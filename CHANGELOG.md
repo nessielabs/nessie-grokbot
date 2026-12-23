@@ -13,7 +13,7 @@ not independently verified marketplace publication dates.
 
 ## 0.1.28 - 2026-12-23
 
-- Skill: update the bundled Nessie guidance.
+- Skill: when a nessie_grep hit on an AI message includes sessionId, use it with nessie_cat to read the surrounding conversation. The hit ID still identifies the matching message.
 
 ## 0.1.27 - 2026-12-21
 
